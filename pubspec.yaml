@@ -1,0 +1,18 @@
+name: riverpod_essentials
+description: The Essential Providers for Riverpod.
+version: 0.0.1
+homepage: "https://darkdong.github.io/home/"
+repository: "https://github.com/darkdong/riverpod-essentials.git"
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  riverpod: ^3.3.2
+  riverpod_annotation: ^4.0.3
+
+dev_dependencies:
+  test: ^1.25.6
+  lints: ^6.0.0
+  build_runner: ^2.15.1
+  riverpod_generator: ^4.0.4
