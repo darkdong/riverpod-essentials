@@ -1,3 +1,3 @@
-## 0.0.1
+## 0.0.2
 
-- Initial version.
+- fix: nullable value provider is not export in riverpod_essentials.dart.
